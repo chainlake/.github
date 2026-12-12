@@ -4,7 +4,7 @@
 From raw data to intelligent insights.
 
 Chainlake is the umbrella for two independent open-source projects:
-**RPCStream** and **SemaQuery**. Use either on its own; together they sketch a
+**RPCStream** and **Aplora**. Use either on its own; together they sketch a
 broader open data platform. They are not presented here as a single integrated
 runtime.
 
@@ -15,7 +15,7 @@ Blockchain is an important initial use case, not the definition of the platform.
 | Project | Category | What it does | Status | Source |
 |---|---|---|---|---|
 | **RPCStream** | RPC-native real-time blockchain data ingestion engine | Streams EVM-compatible blockchain data directly from RPC providers into Kafka, Parquet/S3, or Databricks Unity Catalog. | Available · self-hosted | [chainlake/rpcstream](https://github.com/chainlake/rpcstream) |
-| **SemaQuery** | Semantic-layer-driven Agentic BI platform | Turns natural-language questions into semantically grounded SQL, charts and interactive dashboards. | Available · self-hosted; hosted app in private beta | [chainlake/semaquery](https://github.com/chainlake/semaquery) |
+| **Aplora** | Semantic-layer-driven Agentic BI platform | Turns natural-language questions into semantically grounded SQL, charts and interactive dashboards. | Available · self-hosted; hosted app in private beta | [chainlake/aplora](https://github.com/chainlake/aplora) |
 
 ### RPCStream
 
@@ -33,7 +33,7 @@ Low-latency ingestion is the design target. In a tested environment, validated
 end-to-end latency was approximately **5 seconds**; sub-second latency is not
 claimed as a demonstrated result.
 
-### SemaQuery
+### Aplora
 
 - Natural language → AI Agent → SLayer semantic compilation → SQL → query execution → charts → dashboards
 - Semantic models, measures, dimensions and relationships
@@ -56,7 +56,7 @@ flowchart LR
         R2 --> R5[Databricks Unity Catalog]
     end
 
-    subgraph SQ["SemaQuery · Available"]
+    subgraph SQ["Aplora · Available"]
         S1[Natural-language question] --> S2[AI Agent]
         S2 --> S3[SLayer semantic compilation]
         S3 --> S4[SQL generation]
@@ -65,7 +65,7 @@ flowchart LR
     end
 ```
 
-RPCStream and SemaQuery are independent today. A native RPCStream → SemaQuery
+RPCStream and Aplora are independent today. A native RPCStream → Aplora
 hand-off is **planned**, not shipped.
 
 ## Platform direction
@@ -90,7 +90,7 @@ Status by area:
 | Additional EVM networks | Planned |
 | Non-EVM adapters | Planned |
 | Data preparation, notebooks, pipeline authoring | In Development |
-| Native RPCStream → SemaQuery hand-off | Planned |
+| Native RPCStream → Aplora hand-off | Planned |
 
 ## Philosophy
 
@@ -113,4 +113,4 @@ locked-in runtime.
 
 ## License
 
-RPCStream and SemaQuery are MIT-licensed. See each repository for details.
+RPCStream and Aplora are MIT-licensed. See each repository for details.
