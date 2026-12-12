@@ -61,7 +61,7 @@ flowchart LR
         S2 --> S3[SLayer semantic compilation]
         S3 --> S4[SQL generation]
         S4 --> S5[Query execution]
-        S5 --> S6[Charts / interactive dashboards]
+        S5 --> S6[Interactive applications]
     end
 ```
 
