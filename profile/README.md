@@ -15,7 +15,7 @@ Blockchain is an important initial use case, not the definition of the platform.
 | Project | Category | What it does | Status | Source |
 |---|---|---|---|---|
 | **RPCStream** | RPC-native real-time blockchain data ingestion engine | Streams EVM-compatible blockchain data directly from RPC providers into Kafka, Parquet/S3, or Databricks Unity Catalog. | Available · self-hosted | [chainlake/rpcstream](https://github.com/chainlake/rpcstream) |
-| **Aplora** | Semantic-layer-driven Agentic BI platform | Turns natural-language questions into semantically grounded SQL, charts and interactive dashboards. | Available · self-hosted; hosted app in private beta | [chainlake/aplora](https://github.com/chainlake/aplora) |
+| **Aplora** | AI-powered Data App Platform | Turn business data and knowledge into intelligent applications. | Available · self-hosted; hosted app in private beta | [chainlake/aplora](https://github.com/chainlake/aplora) |
 
 ### RPCStream
 
@@ -35,7 +35,7 @@ claimed as a demonstrated result.
 
 ### Aplora
 
-- Natural language → AI Agent → SLayer semantic compilation → SQL → query execution → charts → dashboards
+- Natural language → AI Agent → SLayer semantic compilation → SQL → query execution → application
 - Semantic models, measures, dimensions and relationships
 - PostgreSQL, MySQL and ClickHouse connectivity
 - Automated chart generation and interactive dashboards
